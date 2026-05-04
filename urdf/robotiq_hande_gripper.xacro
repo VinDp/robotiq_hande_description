@@ -21,7 +21,7 @@
             stop_bit
             slave_id
             use_fake_hardware
-            frequency_hz:=10
+            frequency_hz:=1
             create_socat_tty:=false
             socat_ip_address:=192.168.100.10
             socat_port:=54321
